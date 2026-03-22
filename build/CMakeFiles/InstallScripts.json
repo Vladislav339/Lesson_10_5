@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/user/Documents/PlatformIO/Projects/lesson_10_5/build/cmake_install.cmake",
+		"C:/Users/user/Documents/PlatformIO/Projects/lesson_10_5/build/libs/pybind11/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

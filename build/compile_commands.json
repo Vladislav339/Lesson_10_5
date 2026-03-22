@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/user/Documents/PlatformIO/Projects/lesson_10_5/build",
+  "command": "C:\\PROGRA~2\\MICROS~2\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DPy_NO_LINK_LIB -Dlesson_10_5_EXPORTS -external:IC:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python38\\Include -external:IC:\\Users\\user\\Documents\\PlatformIO\\Projects\\lesson_10_5\\libs\\pybind11\\include -external:W0 /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17 -MDd /bigobj /FoCMakeFiles\\lesson_10_5.dir\\src\\main.cpp.obj /FdCMakeFiles\\lesson_10_5.dir\\ /FS -c C:\\Users\\user\\Documents\\PlatformIO\\Projects\\lesson_10_5\\src\\main.cpp",
+  "file": "C:/Users/user/Documents/PlatformIO/Projects/lesson_10_5/src/main.cpp",
+  "output": "C:/Users/user/Documents/PlatformIO/Projects/lesson_10_5/build/CMakeFiles/lesson_10_5.dir/src/main.cpp.obj"
+}
+]

@@ -1,0 +1,5 @@
+C:/Users/user/Documents/PlatformIO/Projects/lesson_10_5/build/CMakeFiles/lesson_10_5.dir
+C:/Users/user/Documents/PlatformIO/Projects/lesson_10_5/build/CMakeFiles/edit_cache.dir
+C:/Users/user/Documents/PlatformIO/Projects/lesson_10_5/build/CMakeFiles/rebuild_cache.dir
+C:/Users/user/Documents/PlatformIO/Projects/lesson_10_5/build/libs/pybind11/CMakeFiles/edit_cache.dir
+C:/Users/user/Documents/PlatformIO/Projects/lesson_10_5/build/libs/pybind11/CMakeFiles/rebuild_cache.dir
